@@ -1,0 +1,30 @@
+# Chirag Singh | Portfolio
+
+> Personal portfolio of Chirag Singh, a cybersecurity enthusiast.
+
+## About
+
+The site presents Chirag's cybersecurity interests, skills, projects, and contact information.
+
+## Sections
+
+- Home: introduction and cybersecurity skills
+- Projects: GTA Wikipie, Forensify, ADPS, and Old Portfolio
+- Contact: email contact link
+
+## Projects
+
+- GTA Wikipie: https://gtaviwikipie.vercel.app/
+- Forensify: https://forensify.vercel.app/
+- ADPS: https://adps.vercel.app/
+- Old Portfolio: https://chiragsinghco.vercel.app/
+
+## Contact
+
+- Email: mailto:grepchiragsingh7@gmail.com
+- GitHub: https://github.com/initchirag
+- LinkedIn: https://linkedin.com/in/beingchiragsingh
+
+## Technology
+
+Astro, React, TypeScript, and Tailwind CSS.
